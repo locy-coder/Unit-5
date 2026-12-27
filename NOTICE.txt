@@ -1,0 +1,4 @@
+Vosk-browser 0.0.8 by Ciaran O'Reilly and contributors. https://github.com/ccoreilly/vosk-browser
+Adapted for Unit 5 to load local models in memory without persistent storage and identify the last recognition result.
+Vosk and vosk-model-small-en-us-0.15 (Alpha Cephei). https://alphacephei.com/vosk/models
+Model repackaged into three local scripts for offline use. See LICENSE.txt (Apache 2.0).
